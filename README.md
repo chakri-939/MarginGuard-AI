@@ -7,6 +7,10 @@
 MarginGuard AI is an intelligent promotion decision-support system designed for independent grocery retailers. It helps retailers understand which customers are most likely to respond to promotions, determine appropriate discount levels, and evaluate the potential financial impact of targeted campaigns.
 
 Instead of offering blanket discounts to every customer, MarginGuard AI combines customer intelligence, machine learning, and financial simulation to identify opportunities for more profitable promotions.
+<img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/a52b8496-59c1-4f14-8ae0-b26449981a0f" /> <img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/7363428f-2b46-4a5c-8403-1e9a89600d38" /><img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/27bae9c2-f66a-4e07-b063-41c3d8c49ecb" /><img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/a7f9a75b-0a9c-44ee-8b9b-fcbd7df7aad4" />
+
+
+
 
 > **Note:** This project uses synthetic grocery retail data. All customer records, model outputs, and financial estimates are simulated and do not represent actual business results.
 
